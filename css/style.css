@@ -2861,3 +2861,99 @@ nav.scrolled {
     z-index: 3;
   }
 }
+
+
+/* ── Visual polish: keep the original Jaipur-pink identity ── */
+:root {
+  --acc: #f04b91;
+  --blue: #ffd0e3;
+  --amb: #e9ad54;
+  --line: #35232c;
+  --card: #171216;
+}
+html { scroll-padding-top: 92px; }
+body { text-rendering: optimizeLegibility; }
+nav {
+  transition: background .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+nav.scrolled {
+  background: rgba(10,10,10,.88);
+  border-bottom: 1px solid rgba(255,61,143,.22);
+  box-shadow: 0 10px 35px rgba(0,0,0,.18);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.menu a { position: relative; }
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 100%; bottom: -7px;
+  height: 1px;
+  background: var(--acc);
+  transition: right .25s ease;
+}
+.menu a:hover::after, .menu a.on::after { right: 0; }
+#home .sub, .section-intro { max-width: 650px; line-height: 1.8; }
+#home .sub { color: #d2c2ca; }
+#home h1 { max-width: 850px; text-wrap: balance; }
+.proof-strip {
+  position: relative;
+  z-index: 2;
+  border-block: 1px solid var(--line);
+  background: linear-gradient(90deg, rgba(255,61,143,.055), transparent 45%, rgba(255,61,143,.035));
+}
+.proof-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px; padding-block:25px; }
+.proof-grid>div { display:flex; flex-direction:column; gap:7px; min-width:0; }
+.proof-kicker { color:var(--mut); font:10px var(--mono, monospace); letter-spacing:.12em; }
+.proof-grid strong { color:var(--fg); font-size:13px; font-weight:500; }
+.proof-grid strong small { color:var(--mut); font-size:10px; }
+.proof-grid strong span { color:var(--acc); }
+#capabilities, #projects, #why, #journey, #about, #contact { padding-block: clamp(78px,9vw,132px); }
+#projects .section-intro, #why .section-intro { margin:18px 0 42px; color:var(--mut); }
+.proj { gap:clamp(28px,5vw,76px); padding-block:clamp(38px,6vw,76px); border-bottom:1px solid var(--line); }
+.proj:first-child { border-top:1px solid var(--line); }
+.proj h3 { letter-spacing:-.045em; }
+.proj>div:first-child>p:not(.cat) { max-width:540px; line-height:1.8; color:#d0c4ca; }
+.proj .f { max-width:560px; }
+.proj .f li { padding-block:7px; line-height:1.55; }
+.mock { border:1px solid rgba(255,61,143,.2); box-shadow:0 24px 70px rgba(0,0,0,.24); }
+.mh { background:#1a1217; }
+.cat { color:var(--acc); letter-spacing:.1em; }
+.tags span { transition:background .2s ease,border-color .2s ease,transform .2s ease; }
+.tags span:hover { background:rgba(255,61,143,.1); border-color:var(--acc); transform:translateY(-2px); }
+.btn { transition:transform .22s ease,background .22s ease,border-color .22s ease,color .22s ease; }
+.btn:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline:2px solid var(--acc); outline-offset:4px;
+}
+#why .stats>div { border:1px solid var(--line); background:linear-gradient(145deg,rgba(255,61,143,.055),transparent 65%); }
+#why .chk { border:1px solid var(--line); }
+#why .chk h3 { margin-top:0; }
+#journey .ev { padding-block:22px; border-bottom:1px solid var(--line); }
+#journey .ev:first-child { border-top:1px solid var(--line); }
+#contact form { gap:16px; }
+#contact input, #contact textarea {
+  border:1px solid #4a303d; border-radius:3px; background:#130f12;
+  color:var(--fg); padding:13px 14px; width:100%;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+#contact input:focus, #contact textarea:focus {
+  border-color:var(--acc); box-shadow:0 0 0 3px rgba(255,61,143,.1); outline:0;
+}
+#contact label { color:#e5d6dd; }
+#st { min-height:1.5em; color:var(--mut); }
+footer .ft { border-top:1px solid var(--line); }
+#hire { display:none !important; }
+@media (max-width:800px) {
+  .proof-grid { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:18px; }
+  #home .meta { gap:18px; }
+}
+@media (max-width:560px) {
+  .proof-grid { gap:16px 12px; padding-block:19px; }
+  .proof-grid strong { font-size:11px; }
+  #capabilities, #projects, #why, #journey, #about, #contact { padding-block:72px; }
+  .proj { padding-block:38px; }
+  .proof-kicker { font-size:9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  nav, .menu a::after, .tags span, .btn { transition:none !important; }
+}

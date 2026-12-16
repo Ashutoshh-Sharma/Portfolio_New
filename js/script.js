@@ -767,7 +767,7 @@ vec3 col=mix(mix(a,b,.5+.5*sin(n.y*2.4+t*.6+n.x)),c,f*1.1);col+=pow(abs(n.z),24.
         last = document.activeElement;
         tm.hidden = false;
         if (!to.children.length)
-          say("Khamma Ghani! Type help. Recruiters: try hire.");
+          say("Welcome. Type help to explore this portfolio.");
         ti.focus();
       };
       const cls = () => {
@@ -776,9 +776,9 @@ vec3 col=mix(mix(a,b,.5+.5*sin(n.y*2.4+t*.6+n.x)),c,f*1.1);col+=pow(abs(n.z),24.
       };
       const CM = {
         help: () =>
-          "help, about, skills, projects, hire, coffee, joke, whoami, clear, exit",
+          "help, about, skills, projects, contact, whoami, clear, exit",
         about: () =>
-          "Ashutosh Sharma. MCA at Manipal Jaipur, 9.68 CGPA. Builds backends and the occasional frontend. Breaks nothing on purpose.",
+          "Ashutosh Sharma. MCA at Manipal University Jaipur. Focused on Python, backend engineering and applied AI.",
         skills: () =>
           "Python, FastAPI, Flask, React, SQL (MySQL, PostgreSQL, SQL Server), DSA, OOP, DBMS, OS, networks. Fluent in chai.",
         projects: () => {
@@ -798,13 +798,13 @@ vec3 col=mix(mix(a,b,.5+.5*sin(n.y*2.4+t*.6+n.x)),c,f*1.1);col+=pow(abs(n.z),24.
                 encodeURIComponent("Saw your terminal. Let’s talk.")),
             600,
           );
-          return "Excellent decision. Opening an email draft...";
+          return "Opening an email draft...";
         },
         coffee: () =>
           "      ( (\n       ) )\n    .______.\n    |      |]\n    \\      /\n     `----'\nChai preferred. Coffee accepted.",
         joke: () => J[(Math.random() * J.length) | 0],
         whoami: () =>
-          "A developer with a debugger, a sense of humour and an open inbox.",
+          "A software developer focused on Python, backend engineering and applied AI.",
         exit: () => {
           cls();
           return "";
@@ -848,7 +848,7 @@ vec3 col=mix(mix(a,b,.5+.5*sin(n.y*2.4+t*.6+n.x)),c,f*1.1);col+=pow(abs(n.z),24.
       const W = {
         stats: [
           [9.68, 2, "CGPA in MCA, out of 10"],
-          [2, 0, "Full projects built"],
+          [2, 0, "Selected software projects"],
           [2, 0, "Cisco Python certifications"],
           [1, 0, "Hackathon finalist, IIC 3.0"],
         ],
@@ -928,7 +928,7 @@ vec3 col=mix(mix(a,b,.5+.5*sin(n.y*2.4+t*.6+n.x)),c,f*1.1);col+=pow(abs(n.z),24.
         cb.style.width = (n / N) * 100 + "%";
         cm.textContent =
           n == N
-            ? `${n}/${N} matched. Offer letter, anyone?`
+            ? `${n}/${N} selected. Thanks for exploring.`
             : `Match: ${n}/${N}`;
         hp.classList.toggle("hot", n == N);
       };
