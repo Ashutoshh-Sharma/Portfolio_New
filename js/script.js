@@ -65,6 +65,38 @@ document.documentElement.classList.add("js");
         ],
         projects: [
           {
+            name: "IncidentIQ",
+            cat: "Incident intelligence and root-cause investigation",
+            desc: "A full-stack incident intelligence platform that ingests system events, correlates related signals and surfaces evidence-based root-cause suggestions for investigation.",
+            feats: [
+              "Validated event ingestion and duplicate detection",
+              "Multi-tier correlation across services and traces",
+              "Rule-based root-cause suggestions with evidence checks",
+              "Scenario simulator for testing incident workflows",
+              "Backend and frontend test coverage",
+            ],
+            tech: ["React", "Node.js", "Express", "MongoDB", "Jest"],
+            github: "https://github.com/Ashutoshh-Sharma/IncidentIQ",
+            demo: "https://incident-iq-wine.vercel.app/",
+            mock: "incident",
+          },
+          {
+            name: "Mini RAG Assistant",
+            cat: "Retrieval-augmented generation knowledge assistant",
+            desc: "A document question-answering assistant that retrieves relevant passages from a knowledge base before generating a response, helping keep answers grounded in source material.",
+            feats: [
+              "Document ingestion and text chunking",
+              "Gemini embeddings with Qdrant vector search",
+              "Cohere reranking of retrieved passages",
+              "Groq-powered answer generation",
+              "Backend test suite for core workflows",
+            ],
+            tech: ["Python", "Qdrant", "Gemini", "Cohere", "Groq"],
+            github: "https://github.com/Ashutoshh-Sharma/mini-rag-ai-knowledge-assistant",
+            demo: "https://mini-rag-ai-knowledge-assistant.vercel.app/",
+            mock: "rag",
+          },
+          {
             name: "TalentIQ AI",
             cat: "AI-powered recruitment platform",
             desc: "An AI-powered recruitment platform designed to help recruiters manage job postings, applications and candidate shortlisting.",
@@ -185,6 +217,8 @@ document.documentElement.classList.add("js");
         )
         .join("");
       const MOCK = {
+        incident: `<div class="mock" aria-label="Illustrative IncidentIQ incident investigation preview"><div class="mh"><i></i><i></i><i></i><span>Illustrative preview</span></div><div class="mc"><h4>Incident investigation</h4><div class="stg"><span>DETECTED</span><span>CORRELATED</span><span>INVESTIGATING</span></div><div class="row"><span class="av">!</span><span class="nm">Database pool exhaustion<small>postgres-primary · SEV 2</small></span><span class="chip c2">OPEN</span></div><div class="row"><span class="av">↳</span><span class="nm">Connection timeout spike<small>Correlated event · API service</small></span><span class="chip c1">LINKED</span></div><div class="row"><span class="av">↳</span><span class="nm">Request latency anomaly<small>Trace evidence · gateway</small></span><span class="chip c1">LINKED</span></div><p class="hint">Illustrative interface. Root-cause suggestions require supporting evidence.</p></div></div>`,
+        rag: `<div class="mock" aria-label="Illustrative retrieval augmented generation pipeline preview"><div class="mh"><i></i><i></i><i></i><span>Illustrative preview</span></div><div class="mc"><h4>Knowledge retrieval pipeline</h4><div class="stg"><span>INGEST</span><span>EMBED</span><span>RETRIEVE</span><span>RERANK</span></div><div class="row"><span class="av">01</span><span class="nm">Source documents<small>Chunked into searchable passages</small></span><span class="chip c1">READY</span></div><div class="row"><span class="av">02</span><span class="nm">Vector retrieval<small>Qdrant similarity search</small></span><span class="chip c2">TOP-K</span></div><div class="row"><span class="av">03</span><span class="nm">Reranked context<small>Relevant passages for generation</small></span><span class="chip c3">RANKED</span></div><p class="hint">Illustrative pipeline. Generated answers are grounded in retrieved context.</p></div></div>`,
         talent: `<div class="mock" aria-label="Illustrative TalentIQ AI dashboard preview"><div class="mh"><i></i><i></i><i></i><span>Illustrative preview</span></div><div class="mb"><div class="sd"><div class="a">Candidates</div><div>Job postings</div><div>Applications</div><div>Shortlist</div></div><div class="mc"><h4>Recruiter dashboard</h4><div class="stg">${CS.map((s) => `<span>${s}</span>`).join("")}</div>${cands}<p class="hint">Sample data. Click a status to move a candidate along.</p></div></div></div>`,
         hotel: `<div class="mock" aria-label="Illustrative BookNStay dashboard preview"><div class="mh"><i></i><i></i><i></i><span>Illustrative preview</span></div><div class="mb"><div class="sd"><div class="a">Rooms</div><div>Reservations</div><div>Customers</div><div>Staff</div><div>Maintenance</div><div>Billing</div></div><div class="mc"><h4>Room management</h4><div class="rms">${rooms}</div><p class="hint">Sample data. Click a room to change its status.</p></div></div></div>`,
       };
@@ -848,14 +882,14 @@ vec3 col=mix(mix(a,b,.5+.5*sin(n.y*2.4+t*.6+n.x)),c,f*1.1);col+=pow(abs(n.z),24.
       const W = {
         stats: [
           [9.68, 2, "CGPA in MCA, out of 10"],
-          [2, 0, "Selected software projects"],
+          [3, 0, "Selected software projects"],
           [2, 0, "Cisco Python certifications"],
           [1, 0, "Hackathon finalist, IIC 3.0"],
         ],
         why: [
           [
             "Ships end to end.",
-            "TalentIQ AI ties React, FastAPI and PostgreSQL together: login, roles, resume parsing and a recruiter dashboard.",
+            "IncidentIQ combines event ingestion, correlation and evidence-based root-cause suggestions in a tested full-stack investigation workflow.",
           ],
           [
             "Fundamentals first.",
@@ -867,7 +901,7 @@ vec3 col=mix(mix(a,b,.5+.5*sin(n.y*2.4+t*.6+n.x)),c,f*1.1);col+=pow(abs(n.z),24.
           ],
           [
             "Product-minded.",
-            "BookNStay handles rooms, reservations, billing and checkout, built around the people who run a hotel.",
+            "BookNStay brings room availability, reservations, customer records and billing into one practical hotel operations workflow.",
           ],
           [
             "Eager to learn.",
@@ -960,7 +994,7 @@ vec3 col=mix(mix(a,b,.5+.5*sin(n.y*2.4+t*.6+n.x)),c,f*1.1);col+=pow(abs(n.z),24.
         `mailto:${D.email}?subject=${encodeURIComponent("Opportunity for Ashutosh: let’s talk")}`;
       $("#sum").onclick = async (e) => {
         const b = e.currentTarget,
-          s = `Ashutosh Sharma, Software / Full-Stack / Backend Developer, Jaipur, India.\nMCA, Manipal University Jaipur (CGPA 9.68). Python, FastAPI, Flask, React, SQL.\nProjects: TalentIQ AI (React, FastAPI, PostgreSQL) and BookNStay (Flask, MySQL).\nEmail: ${D.email}\nGitHub: ${D.github}\nLinkedIn: ${D.linkedin}`;
+          s = `Ashutosh Sharma, Software / Full-Stack / Backend Developer, Jaipur, India.\nMCA, Manipal University Jaipur (CGPA 9.68). Python, FastAPI, Flask, React, SQL.\nProjects: IncidentIQ (React, Node.js, MongoDB), TalentIQ AI (React, FastAPI, PostgreSQL) and BookNStay (Flask, MySQL).\nEmail: ${D.email}\nGitHub: ${D.github}\nLinkedIn: ${D.linkedin}`;
         try {
           await navigator.clipboard.writeText(s);
           b.textContent = "Copied. Forward away.";
