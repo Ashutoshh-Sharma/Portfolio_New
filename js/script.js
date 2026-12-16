@@ -78,7 +78,23 @@ document.documentElement.classList.add("js");
             tech: ["React", "Node.js", "Express", "MongoDB", "Jest"],
             github: "https://github.com/Ashutoshh-Sharma/IncidentIQ",
             demo: "https://incident-iq-wine.vercel.app/",
-            mock: "talent",
+            mock: "incident",
+          },
+          {
+            name: "Mini RAG Assistant",
+            cat: "Retrieval-augmented generation knowledge assistant",
+            desc: "A document question-answering assistant that retrieves relevant passages from a knowledge base before generating a response, helping keep answers grounded in source material.",
+            feats: [
+              "Document ingestion and text chunking",
+              "Gemini embeddings with Qdrant vector search",
+              "Cohere reranking of retrieved passages",
+              "Groq-powered answer generation",
+              "Backend test suite for core workflows",
+            ],
+            tech: ["Python", "Qdrant", "Gemini", "Cohere", "Groq"],
+            github: "https://github.com/Ashutoshh-Sharma/mini-rag-ai-knowledge-assistant",
+            demo: "https://mini-rag-ai-knowledge-assistant.vercel.app/",
+            mock: "rag",
           },
           {
             name: "TalentIQ AI",
@@ -201,6 +217,8 @@ document.documentElement.classList.add("js");
         )
         .join("");
       const MOCK = {
+        incident: `<div class="mock" aria-label="Illustrative IncidentIQ incident investigation preview"><div class="mh"><i></i><i></i><i></i><span>Illustrative preview</span></div><div class="mc"><h4>Incident investigation</h4><div class="stg"><span>DETECTED</span><span>CORRELATED</span><span>INVESTIGATING</span></div><div class="row"><span class="av">!</span><span class="nm">Database pool exhaustion<small>postgres-primary · SEV 2</small></span><span class="chip c2">OPEN</span></div><div class="row"><span class="av">↳</span><span class="nm">Connection timeout spike<small>Correlated event · API service</small></span><span class="chip c1">LINKED</span></div><div class="row"><span class="av">↳</span><span class="nm">Request latency anomaly<small>Trace evidence · gateway</small></span><span class="chip c1">LINKED</span></div><p class="hint">Illustrative interface. Root-cause suggestions require supporting evidence.</p></div></div>`,
+        rag: `<div class="mock" aria-label="Illustrative retrieval augmented generation pipeline preview"><div class="mh"><i></i><i></i><i></i><span>Illustrative preview</span></div><div class="mc"><h4>Knowledge retrieval pipeline</h4><div class="stg"><span>INGEST</span><span>EMBED</span><span>RETRIEVE</span><span>RERANK</span></div><div class="row"><span class="av">01</span><span class="nm">Source documents<small>Chunked into searchable passages</small></span><span class="chip c1">READY</span></div><div class="row"><span class="av">02</span><span class="nm">Vector retrieval<small>Qdrant similarity search</small></span><span class="chip c2">TOP-K</span></div><div class="row"><span class="av">03</span><span class="nm">Reranked context<small>Relevant passages for generation</small></span><span class="chip c3">RANKED</span></div><p class="hint">Illustrative pipeline. Generated answers are grounded in retrieved context.</p></div></div>`,
         talent: `<div class="mock" aria-label="Illustrative TalentIQ AI dashboard preview"><div class="mh"><i></i><i></i><i></i><span>Illustrative preview</span></div><div class="mb"><div class="sd"><div class="a">Candidates</div><div>Job postings</div><div>Applications</div><div>Shortlist</div></div><div class="mc"><h4>Recruiter dashboard</h4><div class="stg">${CS.map((s) => `<span>${s}</span>`).join("")}</div>${cands}<p class="hint">Sample data. Click a status to move a candidate along.</p></div></div></div>`,
         hotel: `<div class="mock" aria-label="Illustrative BookNStay dashboard preview"><div class="mh"><i></i><i></i><i></i><span>Illustrative preview</span></div><div class="mb"><div class="sd"><div class="a">Rooms</div><div>Reservations</div><div>Customers</div><div>Staff</div><div>Maintenance</div><div>Billing</div></div><div class="mc"><h4>Room management</h4><div class="rms">${rooms}</div><p class="hint">Sample data. Click a room to change its status.</p></div></div></div>`,
       };
