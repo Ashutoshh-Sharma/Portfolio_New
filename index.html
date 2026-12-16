@@ -1,125 +1,473 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#171715">
-  <meta name="description" content="Ashutosh Sharma is a software developer focused on Python, backend engineering and applied AI. Explore selected projects and get in touch.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Ashutosh Sharma — Software Engineer">
-  <meta property="og:description" content="Building useful software. Exploring applied AI. Based in Jaipur, India.">
-  <title>Ashutosh Sharma — Software Engineer</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
-  <script defer src="js/script.js"></script>
-</head>
-<body>
-  <div class="progress" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="Ashutosh Sharma, home">AS<span>·</span></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu <span>＋</span></button>
-    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-      <a href="#work">Work</a><a href="#approach">Approach</a><a href="#about">About</a><a href="#contact">Contact</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Ashutosh Sharma - Software Developer</title>
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <meta property="og:title" content="Ashutosh Sharma - Software Developer" />
+    <meta
+      property="og:description"
+      content="Python, FastAPI, Flask and React developer in Jaipur. Open to opportunities."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ashutosh Sharma",
+        "jobTitle": "Software Developer",
+        "email": "ashutoshhsharma2005@gmail.com",
+        "alumniOf": "Manipal University Jaipur",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Jaipur",
+          "addressRegion": "Rajasthan",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/Ashutoshh-Sharma",
+          "https://linkedin.com/in/ashutoshh-sharma"
+        ]
+      }
+    </script>
+    <meta
+      name="description"
+      content="Ashutosh Sharma is a software and full-stack developer in Jaipur, India, building web applications with Python, FastAPI, Flask and React."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500&family=Yatra+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="pre" aria-hidden="true">
+      <span id="pn">0</span><b>Ashutosh<br />Sharma</b>
+    </div>
+    <div id="bar"></div>
+    <nav>
+      <div class="w">
+        <a class="logo" href="#home">Ashutosh Sharma</a
+        ><button id="tg" aria-expanded="false" aria-controls="mn">Menu</button>
+        <div class="menu" id="mn">
+          <a href="#home">Home</a><a href="#capabilities">Capabilities</a
+          ><a href="#projects">Projects</a><a href="#about">About</a
+          ><a href="#contact">Contact</a>
+        </div>
+      </div>
     </nav>
-    <a class="header-availability" href="mailto:ashutoshhsharma2005@gmail.com"><i></i> Available for opportunities</a>
-  </header>
-
-  <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-top eyebrow"><span>SOFTWARE ENGINEERING / APPLIED AI</span><span>JAIPUR, INDIA · 26°55'N</span></div>
-      <div class="hero-main">
-        <div class="hero-copy">
-          <p class="hero-intro reveal">I’m Ashutosh Sharma.<br>Developer, problem solver, lifelong learner.</p>
-          <h1 class="hero-title"><span>BUILDING</span><span>SOFTWARE</span><span class="title-last">THAT <em>MATTERS.</em></span></h1>
-          <div class="hero-bottom">
-            <p class="hero-description">I work across Python backends, web applications and applied AI. I like understanding the problem first, then building software that makes the solution useful.</p>
-            <div class="hero-actions"><a class="button button-light" href="#work">Explore selected work <span>↘</span></a><a class="text-link" href="https://drive.google.com/file/d/1XkzmbR3tosWRByuPtpOgS_fNkhef5gNF/view" target="_blank" rel="noopener noreferrer">View résumé ↗</a></div>
+    <main>
+      <section id="home">
+        <svg
+          class="arch"
+          viewBox="0 -24 200 334"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <defs>
+            <pattern
+              id="jl"
+              width="14"
+              height="14"
+              patternUnits="userSpaceOnUse"
+            >
+              <path
+                d="M7 0L14 7L7 14L0 7Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width=".6"
+              />
+            </pattern>
+            <clipPath id="ia">
+              <path
+                d="M44 310V135C44 80 80 48 100 32C120 48 156 80 156 135V310Z"
+              />
+            </clipPath>
+          </defs>
+          <g fill="none" stroke="currentColor" stroke-width="1.1">
+            <path
+              class="dr"
+              pathLength="1"
+              d="M20 310V130C20 60 70 20 100 4C130 20 180 60 180 130V310"
+            />
+            <path
+              class="dr b"
+              pathLength="1"
+              d="M44 310V135C44 80 80 48 100 32C120 48 156 80 156 135V310"
+            />
+            <path
+              class="dr b"
+              pathLength="1"
+              d="M8 310H192M100 4V-12M93 -12H107"
+            />
+            <rect
+              class="jl"
+              x="44"
+              y="32"
+              width="112"
+              height="278"
+              fill="url(#jl)"
+              stroke="none"
+              clip-path="url(#ia)"
+            />
+            <circle cx="100" cy="-17" r="4" fill="var(--rose)" stroke="none" />
+          </g>
+        </svg>
+        <div class="pend">
+          <div class="sw">
+            <div class="strap" aria-hidden="true"></div>
+            <div class="clip" aria-hidden="true"></div>
+            <div class="card" role="group" aria-label="Interactive profile card">
+              <div class="card-inner">
+              <div class="fc ft">
+                <div class="band" aria-hidden="true"></div>
+                <p class="pass">Access level: full stack</p>
+                <p class="pn2">Ashutosh<br />Sharma</p>
+                <p class="dvn" lang="hi">आशुतोष शर्मा</p>
+                <ul class="rl">
+                  <li>Software developer</li>
+                  <li>Full-stack and backend</li>
+                  <li>AI and ML enthusiast</li>
+                </ul>
+                <p class="stt">
+                  <span class="dot"></span>Open to opportunities
+                </p>
+                <div class="bc" aria-hidden="true"></div>
+                <button class="flp" type="button">Flip for contact</button>
+              </div>
+              <div class="fc bk" aria-label="Contact information">
+                <div class="band" aria-hidden="true"></div>
+                <p class="pass">CONTACT / 02</p>
+                <p class="pn2">Let’s talk<span>.</span></p>
+                <p class="contact-intro">Have an idea, opportunity, or interesting problem to solve?</p>
+                <div class="contact-links">
+                  <a id="b1" href="#" aria-label="Send Ashutosh an email"><span class="contact-icon" aria-hidden="true">@</span><span><small>EMAIL</small><b>ashutoshhsharma2005@gmail.com</b></span><span class="contact-arrow" aria-hidden="true">↗</span></a>
+                  <a id="b2" href="#" target="_blank" rel="noopener noreferrer" aria-label="Visit Ashutosh on GitHub"><span class="contact-icon" aria-hidden="true">GH</span><span><small>GITHUB</small><b>/Ashutoshh-Sharma</b></span><span class="contact-arrow" aria-hidden="true">↗</span></a>
+                  <a id="b3" href="#" target="_blank" rel="noopener noreferrer" aria-label="Connect with Ashutosh on LinkedIn"><span class="contact-icon" aria-hidden="true">in</span><span><small>LINKEDIN</small><b>/in/ashutoshh-sharma</b></span><span class="contact-arrow" aria-hidden="true">↗</span></a>
+                </div>
+                <p class="loc"><span aria-hidden="true">⌖</span> Jaipur, Rajasthan, India</p>
+                <button class="flp" type="button">← Back to profile</button>
+              </div>
+              </div>
+            </div>
+            <svg class="stk" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="58" fill="var(--acc)" />
+              <path
+                id="cp"
+                d="M60 60m-42 0a42 42 0 1 1 84 0a42 42 0 1 1 -84 0"
+                fill="none"
+              />
+              <text
+                font-size="11"
+                font-weight="500"
+                fill="currentColor"
+                textLength="258"
+                lengthAdjust="spacing"
+              >
+                <textPath href="#cp">
+                  Open to opportunities • Jaipur, India •
+                </textPath>
+              </text>
+              <text
+                x="60"
+                y="68"
+                text-anchor="middle"
+                font-size="24"
+                fill="currentColor"
+              >
+                ❖
+              </text>
+            </svg>
           </div>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-core"><span>AS</span><small>JAIPUR<br>INDIA</small></div>
-          <span class="art-coordinate coord-one">26° 54'  N</span><span class="art-coordinate coord-two">75° 47'  E</span>
-          <span class="art-cross cross-one">＋</span><span class="art-cross cross-two">＋</span>
+        <div class="w">
+          <p class="kick" lang="hi">
+            पधारो म्हारे पोर्टफोलियो
+            <span lang="en">(Welcome to my portfolio)</span>
+          </p>
+          <h1 id="h1">I turn ideas into software people can actually use.</h1>
+          <p class="sub">
+            MCA student and aspiring software developer building full-stack applications with Python, FastAPI, React and SQL. I enjoy turning practical problems into clear, usable software.
+          </p>
+          <p class="joke" id="jk"></p>
+          <div class="cta">
+            <a class="btn p" href="#projects"> Explore my work </a>
+
+            <a class="btn" href="#contact"> Get in touch </a>
+
+            <a
+              class="btn g"
+              id="resume"
+              href="https://drive.google.com/file/d/1XkzmbR3tosWRByuPtpOgS_fNkhef5gNF/view"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Resume <span>↗</span>
+            </a>
+
+            <button
+              class="btn g"
+              id="tbtn"
+              type="button"
+              title="Or press the backtick key"
+            >
+              Open terminal
+            </button>
+          </div>
+          <div class="meta">
+            <div>
+              <b>Ashutosh Sharma</b>Software Developer / Full-Stack Developer
+            </div>
+            <div><b>Jaipur, India</b><span id="clk"></span></div>
+            <div>
+              <b>MCA, Manipal University Jaipur</b>Currently pursuing, 2025–2027
+            </div>
+            <div>
+              <b><span class="dot"></span>Open to opportunities</b
+              ><a href="#contact">Say hello</a>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="hero-meta"><span>01 / INTRODUCTION</span><span>PYTHON · BACKEND · APPLIED AI</span><a href="#work">SCROLL TO EXPLORE ↓</a></div>
-    </section>
+      </section>
 
-    <section class="ticker" aria-label="Core technologies"><div class="ticker-track"><span>PYTHON</span><b>✳</b><span>FASTAPI</span><b>✳</b><span>FLASK</span><b>✳</b><span>POSTGRESQL</span><b>✳</b><span>REACT</span><b>✳</b><span>APPLIED AI</span><b>✳</b><span>PYTHON</span><b>✳</b><span>FASTAPI</span><b>✳</b><span>FLASK</span><b>✳</b><span>POSTGRESQL</span><b>✳</b><span>REACT</span><b>✳</b><span>APPLIED AI</span><b>✳</b></div></section>
-
-    <section id="work" class="work-section section-wrap">
-      <div class="section-heading"><div><p class="eyebrow">02 / SELECTED WORK</p><h2>Less talk.<br><span>More making.</span></h2></div><p class="section-note">A selection of projects where I explored real workflows, backend systems and practical applications of AI.</p></div>
-      <div class="project-list">
-        <article class="project project-featured">
-          <div class="project-visual visual-incident" aria-label="Abstract incident monitoring interface illustration">
-            <div class="visual-top"><span>INCIDENT / 001</span><span>LIVE SYSTEMS</span></div>
-            <div class="incident-layout"><div class="incident-side"><i></i><i></i><i></i><i></i></div><div class="incident-main"><div class="incident-status"><b></b> INCIDENT DETECTED <span>SEV 02</span></div><div class="incident-chart"><svg viewBox="0 0 500 150" role="img" aria-label="Illustrative event activity line"><path d="M0 112 L45 106 80 108 110 98 145 103 178 88 205 92 230 35 250 92 280 85 315 98 350 45 370 91 410 80 450 86 500 64" fill="none" stroke="currentColor" stroke-width="2"/></svg></div><div class="incident-metrics"><span>EVENT CORRELATION</span><strong>ROOT CAUSE ANALYSIS</strong><span>INVESTIGATION</span></div></div></div>
-            <div class="visual-caption">INCIDENTIQ <span>EVENT INTELLIGENCE</span></div>
-          </div>
-          <div class="project-info"><div class="project-number">01 <span>· FULL-STACK SYSTEM</span></div><h3>IncidentIQ</h3><p class="project-summary">An incident intelligence platform that groups related events and helps teams investigate what went wrong, without jumping to conclusions.</p><ul class="project-points"><li>Event ingestion, validation and deduplication</li><li>Multi-tier correlation across services and traces</li><li>Rule-based root-cause suggestions with evidence gates</li><li>Scenario simulator and tested investigation workflows</li></ul><div class="tag-list"><span>MERN</span><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>Jest</span></div><div class="project-links"><a href="https://github.com/Ashutoshh-Sharma/IncidentIQ" target="_blank" rel="noopener noreferrer">SOURCE CODE ↗</a><a href="https://incident-iq-wine.vercel.app/" target="_blank" rel="noopener noreferrer">LIVE PROJECT ↗</a></div></div>
-        </article>
-
-        <article class="project">
-          <div class="project-visual visual-rag" aria-label="Abstract retrieval augmented generation pipeline illustration">
-            <div class="visual-top"><span>KNOWLEDGE / 002</span><span>RETRIEVAL PIPELINE</span></div>
-            <div class="rag-flow"><div class="rag-node">YOUR<br>DOCUMENTS</div><span>→</span><div class="rag-node">EMBED<br>& INDEX</div><span>→</span><div class="rag-node rag-node-accent">RETRIEVE<br>& RERANK</div><span>→</span><div class="rag-node">GENERATE<br>ANSWER</div></div>
-            <div class="rag-foot"><span>QDRANT VECTOR SEARCH</span><span>GROUNDED RESPONSES</span></div>
-          </div>
-          <div class="project-info"><div class="project-number">02 <span>· APPLIED AI</span></div><h3>Mini RAG Assistant</h3><p class="project-summary">A document question-answering application that retrieves relevant knowledge before generating a response, helping keep answers grounded in source material.</p><ul class="project-points"><li>Document ingestion and chunking pipeline</li><li>Gemini embeddings with Qdrant vector search</li><li>Cohere reranking and Groq-powered generation</li><li>Backend test suite covering core workflows</li></ul><div class="tag-list"><span>Python</span><span>RAG</span><span>Qdrant</span><span>Gemini</span><span>Cohere</span><span>Groq</span></div><div class="project-links"><a href="https://github.com/Ashutoshh-Sharma/mini-rag-ai-knowledge-assistant" target="_blank" rel="noopener noreferrer">SOURCE CODE ↗</a><a href="https://mini-rag-ai-knowledge-assistant.vercel.app/" target="_blank" rel="noopener noreferrer">LIVE PROJECT ↗</a></div></div>
-        </article>
-
-        <article class="project">
-          <div class="project-visual visual-talent" aria-label="Abstract recruitment workflow illustration">
-            <div class="visual-top"><span>PEOPLE / 003</span><span>RECRUITMENT WORKFLOW</span></div>
-            <div class="talent-board"><div class="talent-column"><b>APPLIED</b><i></i><i></i><i></i></div><div class="talent-column"><b>SCREENING</b><i></i><i></i></div><div class="talent-column"><b>SHORTLIST</b><i></i><i></i></div><div class="talent-column"><b>HIRED</b><i></i></div></div>
-            <div class="visual-caption">TALENTIQ AI <span>CANDIDATE PIPELINE</span></div>
-          </div>
-          <div class="project-info"><div class="project-number">03 <span>· FULL-STACK APPLICATION</span></div><h3>TalentIQ AI</h3><p class="project-summary">A recruitment workflow application designed to help recruiters organise job postings, applications and candidate shortlisting in one place.</p><ul class="project-points"><li>JWT authentication and role-based access</li><li>Resume upload, parsing and candidate extraction</li><li>Recruiter dashboard and applicant tracking</li></ul><div class="tag-list"><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>JWT</span></div><div class="project-links"><span class="link-pending">REPOSITORY LINK NOT PUBLISHED</span></div></div>
-        </article>
-
-        <article class="project">
-          <div class="project-visual visual-book" aria-label="Abstract hotel room availability illustration">
-            <div class="visual-top"><span>HOSPITALITY / 004</span><span>OPERATIONS</span></div>
-            <div class="room-grid"><div><small>ROOM 101</small><b>AVAILABLE</b></div><div><small>ROOM 102</small><b class="occupied">OCCUPIED</b></div><div><small>ROOM 103</small><b>AVAILABLE</b></div><div><small>ROOM 201</small><b class="occupied">OCCUPIED</b></div><div><small>ROOM 202</small><b>AVAILABLE</b></div><div><small>ROOM 203</small><b>AVAILABLE</b></div></div>
-            <div class="visual-caption">BOOKNSTAY <span>ROOM MANAGEMENT</span></div>
-          </div>
-          <div class="project-info"><div class="project-number">04 <span>· WEB APPLICATION</span></div><h3>BookNStay</h3><p class="project-summary">A hotel management application focused on day-to-day operations, from room availability and reservations to billing and checkout.</p><ul class="project-points"><li>Room and reservation management</li><li>Customer, staff and maintenance records</li><li>Invoice generation, billing and checkout</li></ul><div class="tag-list"><span>Python</span><span>Flask</span><span>MySQL</span><span>SQLAlchemy</span></div><div class="project-links"><span class="link-pending">REPOSITORY LINK NOT PUBLISHED</span></div></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="approach" class="approach-section">
-      <div class="section-wrap">
-        <p class="eyebrow">03 / HOW I THINK</p><h2>Good engineering<br>starts <em>before</em> code.</h2>
-        <div class="approach-grid">
-          <article><span>01</span><h3>Understand the problem</h3><p>Clarify who the software is for, what is slowing them down and what a useful outcome looks like.</p></article>
-          <article><span>02</span><h3>Build the foundations</h3><p>Think through data, APIs, edge cases and system boundaries before adding complexity.</p></article>
-          <article><span>03</span><h3>Test and improve</h3><p>Validate behaviour, learn from feedback and make the next iteration more reliable.</p></article>
+      <section class="proof-strip" aria-label="Quick profile highlights">
+        <div class="w proof-grid">
+          <div><span class="proof-kicker">CURRENTLY</span><strong>MCA · Manipal University Jaipur</strong></div>
+          <div><span class="proof-kicker">ACADEMICS</span><strong>9.68 <small>/ 10 CGPA</small></strong></div>
+          <div><span class="proof-kicker">BUILDING WITH</span><strong>Python · FastAPI · React</strong></div>
+          <div><span class="proof-kicker">BASED IN</span><strong>Jaipur, India <span aria-hidden="true">↗</span></strong></div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="about" class="about-section section-wrap">
-      <div class="about-left"><p class="eyebrow">04 / A LITTLE ABOUT ME</p><h2>Curious by nature.<br><span>Practical by choice.</span></h2></div>
-      <div class="about-right"><p class="about-lead">I’m pursuing my Master of Computer Applications at Manipal University Jaipur. My interests sit around software engineering, backend development and applied AI.</p><p>I enjoy learning how systems work, connecting the pieces across a product and getting beyond a demo to understand how an application behaves. I’m still growing, and I value being able to explain the decisions behind what I build.</p>
-        <div class="education"><div><span>2025 — 2027</span><b>Master of Computer Applications</b><small>Manipal University Jaipur · CGPA 9.68 / 10</small></div><div><span>2022 — 2025</span><b>Bachelor of Computer Applications</b><small>University of Rajasthan · 78.93%</small></div></div>
-        <div class="recognition"><span>RECOGNITION</span><p>IIC 3.0 Hackathon finalist · Cisco Python Essentials 1 & 2</p></div>
-      </div>
-    </section>
+      <div class="mq" aria-hidden="true"><div id="mqi"></div></div>
+      <div class="zz" aria-hidden="true"></div>
+      <section id="capabilities">
+        <div class="w">
+          <p class="lbl">What I work with</p>
+          <h2 class="rv">From an idea to something that works.</h2>
+          <div class="caps" id="caps"></div>
+        </div>
+      </section>
 
-    <section class="stack-section section-wrap"><p class="eyebrow">05 / TOOLS IN THE WORKSHOP</p><h2>My current toolkit.</h2><div class="stack-grid"><div><span>01 / LANGUAGES</span><p>Python · JavaScript · SQL</p></div><div><span>02 / BACKEND</span><p>FastAPI · Flask · Node.js · REST APIs</p></div><div><span>03 / FRONTEND</span><p>React · HTML · CSS · Tailwind</p></div><div><span>04 / DATA</span><p>PostgreSQL · MySQL · MongoDB · Qdrant</p></div><div><span>05 / ENGINEERING</span><p>Git · GitHub · Testing · JWT · SQLAlchemy</p></div><div><span>06 / FOUNDATIONS</span><p>DSA · OOP · DBMS · OS · Networks</p></div></div></section>
+      <section id="projects">
+        <div class="w">
+          <p class="lbl">SELECTED WORK · BUILT TO SOLVE REAL PROBLEMS</p>
+          <h2 class="rv">Products, not just code.</h2>
+          <p class="section-intro rv">A closer look at what I built, the problems each product addresses, and the tools behind the solution.</p>
+          <div id="plist"></div>
+        </div>
+      </section>
 
-    <footer id="contact" class="contact-section">
-      <div class="section-wrap"><p class="eyebrow">06 / OPEN TO GOOD WORK</p><h2>Have a problem<br>worth <em>solving?</em></h2><div class="contact-bottom"><p>I’m open to software development internships, early-career roles and thoughtful collaborations. If you’re building something useful, let’s talk.</p><a class="contact-email" href="mailto:ashutoshhsharma2005@gmail.com">LET’S TALK <span>↗</span></a></div>
-        <div class="footer-line"><a class="footer-name" href="#top">ASHUTOSH SHARMA<span>®</span></a><div class="footer-links"><a href="mailto:ashutoshhsharma2005@gmail.com">EMAIL ↗</a><a href="https://github.com/Ashutoshh-Sharma" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://linkedin.com/in/ashutoshh-sharma" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="https://drive.google.com/file/d/1XkzmbR3tosWRByuPtpOgS_fNkhef5gNF/view" target="_blank" rel="noopener noreferrer">RÉSUMÉ ↗</a></div><span class="copyright">© 2026 · JAIPUR, INDIA</span></div>
+      <section id="why">
+        <div class="w">
+          <p class="lbl">THE QUICK RECRUITER TOUR · UNDER 60 SECONDS</p>
+          <h2 class="rv">What I can bring to your team.</h2>
+          <p class="section-intro rv">A strong computer science foundation, hands-on project experience, and the curiosity to learn, collaborate and improve.</p>
+          <div class="stats" id="stats"></div>
+          <div class="why">
+            <ul class="rs" id="rs"></ul>
+            <div class="chk">
+              <h3>How I approach engineering</h3>
+              <ul id="cl"></ul>
+              <div class="b2"><i id="cb"></i></div>
+              <p id="cm" role="status">Scroll to run the match.</p>
+              <div class="cta">
+                <button class="btn p" id="sum" type="button">
+                  Copy 30-second summary</button
+                ><a class="btn" id="oh" href="#contact"
+                  >Send the offer letter</a
+                >
+              </div>
+            </div>
+          </div>
+          <ol class="st">
+            <li>
+              <span class="n">Step 1</span>
+              <h3>Start a conversation</h3>
+              <p>Reach out to discuss a role, project or collaboration.</p>
+            </li>
+            <li>
+              <span class="n">Step 2</span>
+              <h3>Share the context</h3>
+              <p>I’d love to understand the team, product and problem you’re solving.</p>
+            </li>
+            <li>
+              <span class="n">Step 3</span>
+              <h3>Build and learn</h3>
+              <p>Bring curiosity, communicate clearly and contribute thoughtfully.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="journey">
+        <div class="w">
+          <p class="lbl">Education and journey</p>
+          <h2 class="rv">Always learning. Always building.</h2>
+          <div class="tl" id="tl"></div>
+          <ul class="ach" id="ach"></ul>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="w">
+          <p class="lbl">About me</p>
+          <h2 class="rv">
+            Behind every line of code, there’s a problem worth solving.
+          </h2>
+          <div class="about">
+            <p>
+              I’m an MCA student and software developer interested in building
+              applications that combine thoughtful engineering with practical
+              problem-solving.
+            </p>
+            <p>
+              I enjoy exploring new technologies, understanding how systems work
+              and turning ideas into functional software.
+            </p>
+            <p>
+              Good software is not just about writing code. It’s about
+              understanding the problem, designing the right solution and
+              building something people can actually use.
+            </p>
+          </div>
+          <div class="lm">
+            <p class="lh">Seekhna kabhi band nahi hota.</p>
+            <p class="tw">
+              Currently exploring <b id="tw"></b
+              ><i class="cr" aria-hidden="true"></i>
+            </p>
+            <ul class="hb">
+              <li>Read the docs first. Ask sharper questions after.</li>
+              <li>Break it in dev, so it never breaks in prod.</li>
+              <li>Ship, get feedback, fix, repeat.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="w">
+          <p class="lbl">Contact</p>
+          <h2 class="rv">Have something interesting to build?</h2>
+          <div class="ct">
+            <div>
+              <p class="about" style="margin: 0">
+                I’m open to software development internships and early-career opportunities. Let’s talk about the problems your team is solving.
+              </p>
+              <div class="cl">
+                <a id="mail" href="#">Email</a
+                ><a id="gh" href="#" target="_blank" rel="noopener">GitHub</a
+                ><a id="li" href="#" target="_blank" rel="noopener">LinkedIn</a>
+              </div>
+              <div class="cta">
+                <button class="btn" id="cp" type="button">Copy email</button>
+              </div>
+              <p class="lbl" style="margin-top: 22px">
+                Gulabi Nagri (Pink City), Jaipur, Rajasthan, India
+              </p>
+            </div>
+            <form id="f">
+              <label
+                >Your name<input name="n" required autocomplete="name" /></label
+              ><label
+                >Your email<input
+                  name="e"
+                  type="email"
+                  required
+                  autocomplete="email" /></label
+              ><label
+                >Message<textarea name="m" rows="4" required></textarea></label
+              ><button
+                class="btn p"
+                type="submit"
+                style="align-self: flex-start"
+              >
+                Send message
+              </button>
+              <p id="st" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="zz" aria-hidden="true"></div>
+
+    <footer>
+      <div class="w">
+        <p class="big" aria-hidden="true">Ashutosh Sharma</p>
+        <p class="big dv" lang="hi" aria-hidden="true">आशुतोष शर्मा</p>
+
+        <div class="ft">
+          <span>© 2026 Ashutosh Sharma</span>
+
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              gap: 12px;
+            "
+          >
+            <span>Built in Jaipur, fuelled by chai</span>
+
+            <p
+              style="
+                margin: 0;
+                font-size: 13px;
+                color: #888;
+                text-align: center;
+              "
+            >
+              Crafted with <span style="color: #e83e83">♥</span> by
+              <a
+                href="https://www.instagram.com/heywebcraft/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="
+                  color: inherit;
+                  font-weight: 600;
+                  text-decoration: none;
+                  transition: color 0.3s ease;
+                "
+                onmouseover="this.style.color = '#ff2e88'"
+                onmouseout="this.style.color = 'inherit'"
+              >
+                heywebcraft ↗
+              </a>
+            </p>
+          </div>
+
+          <a href="#home">Back to top</a>
+        </div>
       </div>
     </footer>
-  </main>
-</body>
+
+    <div id="term" role="dialog" aria-modal="true" aria-label="Terminal" hidden>
+      <div class="tp">
+        <div class="th">
+          <span>ashutosh@portfolio ~ %</span
+          ><button id="tx" type="button">Close (esc)</button>
+        </div>
+        <div id="to" aria-live="polite"></div>
+        <label class="tl2"
+          ><span>$</span
+          ><input
+            id="ti"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Terminal command"
+        /></label>
+      </div>
+    </div>
+
+    <script src="js/script.js" defer></script>
+  </body>
 </html>
